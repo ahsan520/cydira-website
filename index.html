@@ -507,6 +507,12 @@ footer { background: var(--bg2); padding: 64px 0 32px; position: relative; z-ind
   section.s { padding: 60px 0; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+.chk{display:flex!important;flex-direction:row!important;gap:10px;align-items:flex-start}
+.chk input{width:auto!important;margin:4px 0 0;flex:none}
+#cb{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:560px;margin:auto;z-index:99}
+#cb[hidden]{display:none}
+#cb button{margin:8px 8px 0 0}
+#v-privacy h3{margin-top:24px}
 </style>
 </head>
 <body>
@@ -519,11 +525,11 @@ footer { background: var(--bg2); padding: 64px 0 32px; position: relative; z-ind
     <a href="#services" data-n="services">Services</a>
     <a href="#pricing" data-n="pricing">Pricing</a>
     <a href="#about" data-n="about">About</a>
-    <a href="#contact" data-n="contact">Contact</a>
+    <a href="#industries" data-n="industries">Industries</a><a href="https://docs.cydira.com/">Docs</a><a href="#contact" data-n="contact">Contact</a>
   </nav>
   <div class="nav-actions">
     <button class="icon-btn" id="themeBtn" aria-label="Toggle color theme" title="Toggle theme">&#9680;</button>
-    <a class="btn" href="mailto:sales@cydira.com?subject=Demo%20request&amp;body=Hi%20Cydira%20team%2C%0A%0AI%27d%20like%20to%20request%20a%20demo.%0A%0AName%3A%20%0ACompany%3A%20%0APhone%3A%20">Request demo</a>
+    <a class="btn" href="#contact">Request demo</a>
     <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
   </div>
 </div></div>
@@ -536,7 +542,7 @@ footer { background: var(--bg2); padding: 64px 0 32px; position: relative; z-ind
       <div class="tag"><span class="dot"></span>ASIX SecOps Platform</div>
       <h1>Asynchronous security <span class="grad-text">at scale.</span></h1>
       <p class="lead">ASIX brings log search, detections, alerts, cases and approval-gated response into one portal. Run it at home or across a global enterprise.</p>
-      <div class="cta"><a class="btn" href="mailto:sales@cydira.com?subject=Demo%20request&amp;body=Hi%20Cydira%20team%2C%0A%0AI%27d%20like%20to%20request%20a%20demo.%0A%0AName%3A%20%0ACompany%3A%20%0APhone%3A%20">Request a demo</a><a class="btn alt" href="#platform">Explore the platform</a></div>
+      <div class="cta"><a class="btn" href="#contact">Request a demo</a><a class="btn alt" href="#platform">Explore the platform</a></div>
     </div>
     <div class="frame" aria-label="ASIX Live Triage Preview">
       <div class="frame-bar">
@@ -593,7 +599,7 @@ footer { background: var(--bg2); padding: 64px 0 32px; position: relative; z-ind
   <section class="s alt"><div class="wrap">
     <h2>Automation you can trust.</h2>
     <p class="sub">Every automated action in ASIX is off until an administrator turns it on. Each has a risk level and an autonomy limit, and every run is audited. Playbooks are registered with a second person&rsquo;s approval.</p>
-    <a class="btn" href="mailto:sales@cydira.com?subject=Contact%20request&amp;body=Hi%20Cydira%20team%2C%0A%0AI%27d%20like%20to%20request%20a%20demo.%0A%0AName%3A%20%0ACompany%3A%20%0APhone%3A%20">Talk to our team</a>
+    <a class="btn" href="#contact">Talk to our team</a>
   </div></section>
 
   <section class="s"><div class="wrap story">
@@ -615,7 +621,7 @@ footer { background: var(--bg2); padding: 64px 0 32px; position: relative; z-ind
     <div class="tag"><span class="dot"></span>ASIX portal</div>
     <h1>Everything your security team needs, in one portal.</h1>
     <p class="lead">Collect data, search it, detect threats, work cases and respond, with access control and audit built in from the start.</p>
-    <div class="cta"><a class="btn" href="mailto:sales@cydira.com?subject=Demo%20request&amp;body=Hi%20Cydira%20team%2C%0A%0AI%27d%20like%20to%20request%20a%20demo.%0A%0AName%3A%20%0ACompany%3A%20%0APhone%3A%20">Request a demo</a><a class="btn alt" href="https://asix.cydira.com" target="_blank" rel="noopener">Launch ASIX portal &nearr;</a></div>
+    <div class="cta"><a class="btn" href="#contact">Request a demo</a><a class="btn alt" href="https://asix.cydira.com" target="_blank" rel="noopener">Launch ASIX portal &nearr;</a></div>
   </div></div>
   <section class="s alt"><div class="wrap">
     <div class="tag"><span class="dot"></span>Inside the portal</div>
@@ -643,7 +649,7 @@ footer { background: var(--bg2); padding: 64px 0 32px; position: relative; z-ind
     <div class="tag"><span class="dot"></span>ASIX Residential</div>
     <h1>Real security operations for your home and small office.</h1>
     <p class="lead">See what is happening on your servers, router and cloud accounts. Get clear alerts and block bad actors, without a security team or an enterprise budget.</p>
-    <div class="cta"><a class="btn" href="mailto:sales@cydira.com?subject=Demo%20request&amp;body=Hi%20Cydira%20team%2C%0A%0AI%27d%20like%20to%20request%20a%20demo.%0A%0AName%3A%20%0ACompany%3A%20%0APhone%3A%20">Request a demo</a><a class="btn alt" href="#enterprise">Need more? See Enterprise</a></div>
+    <div class="cta"><a class="btn" href="#contact">Request a demo</a><a class="btn alt" href="#enterprise">Need more? See Enterprise</a></div>
   </div></div>
   <section class="s alt"><div class="wrap">
     <h2>What you get</h2><p class="sub">A complete detect-and-respond toolkit on a single installation.</p>
@@ -652,7 +658,7 @@ footer { background: var(--bg2); padding: 64px 0 32px; position: relative; z-ind
   <section class="s"><div class="wrap">
     <h2>Ready-made content packs</h2>
     <p class="sub">Install detection rules built for home setups, such as a Home Linux server pack (SSH and sudo activity) and a Home router and firewall pack. More packs can be added from signed feeds.</p>
-    <a class="btn" href="mailto:sales@cydira.com?subject=ASIX%20Residential%20inquiry&amp;body=Hi%20Cydira%20team%2C%0A%0AI%27d%20like%20to%20request%20a%20demo.%0A%0AName%3A%20%0ACompany%3A%20%0APhone%3A%20">Get ASIX Residential</a>
+    <a class="btn" href="#contact" data-int="ASIX Residential">Get ASIX Residential</a>
   </div></section>
 </div>
 
@@ -662,7 +668,7 @@ footer { background: var(--bg2); padding: 64px 0 32px; position: relative; z-ind
     <div class="tag"><span class="dot"></span>ASIX Enterprise</div>
     <h1>Security operations that scale from one site to many.</h1>
     <p class="lead">Everything in Residential, plus endpoint agents, XDR, posture management, automated response, ASIX AI and multi-tenant operation. Built for SMBs and scaled for enterprise.</p>
-    <div class="cta"><a class="btn" href="mailto:sales@cydira.com?subject=Demo%20request&amp;body=Hi%20Cydira%20team%2C%0A%0AI%27d%20like%20to%20request%20a%20demo.%0A%0AName%3A%20%0ACompany%3A%20%0APhone%3A%20">Request a demo</a><a class="btn alt" href="#services">Add managed services</a></div>
+    <div class="cta"><a class="btn" href="#contact">Request a demo</a><a class="btn alt" href="#services">Add managed services</a></div>
   </div></div>
   <section class="s alt"><div class="wrap">
     <h2>Added in Enterprise</h2><p class="sub">The extra capabilities your team gets on top of the Residential core.</p>
@@ -693,7 +699,7 @@ footer { background: var(--bg2); padding: 64px 0 32px; position: relative; z-ind
         <div class="price">$99<small> per year</small></div>
         <p>Per installation, or $10 a month. 30-day free trial.</p>
         <ul class="chk"><li>Log search, dashboards and reports</li><li>Detections, alerts and cases</li><li>Threat intelligence and IOC feeds</li><li>Block, allow and watch lists</li><li>Cloud log sources and notifications</li></ul>
-        <a class="btn alt" href="mailto:sales@cydira.com?subject=Free%20trial%20request&amp;body=Hi%20Cydira%20team%2C%0A%0AI%27d%20like%20to%20request%20a%20demo.%0A%0AName%3A%20%0ACompany%3A%20%0APhone%3A%20" style="margin-top:auto">Start free trial</a>
+        <a class="btn alt" href="#contact" style="margin-top:auto">Start free trial</a>
       </div>
       <div class="card hl">
         <span class="pill">Businesses and providers</span>
@@ -701,7 +707,7 @@ footer { background: var(--bg2); padding: 64px 0 32px; position: relative; z-ind
         <div class="price">From $4<small> per endpoint a month</small></div>
         <p>Billed annually, with a 50-endpoint minimum. Lower rates at higher volume.</p>
         <ul class="chk"><li>Everything in Residential</li><li>Endpoint agents and asset inventory</li><li>Posture management and XDR view</li><li>SOAR playbooks and ASIX AI</li><li>Compliance checks and multi-tenant operation</li></ul>
-        <a class="btn" href="mailto:sales@cydira.com?subject=Sales%20inquiry&amp;body=Hi%20Cydira%20team%2C%0A%0AI%27d%20like%20to%20request%20a%20demo.%0A%0AName%3A%20%0ACompany%3A%20%0APhone%3A%20" style="margin-top:auto">Talk to sales</a>
+        <a class="btn" href="#contact" style="margin-top:auto">Talk to sales</a>
       </div>
     </div>
   </div></section>
@@ -796,15 +802,22 @@ footer { background: var(--bg2); padding: 64px 0 32px; position: relative; z-ind
     <form id="f">
       <label>Name<input id="n" required autocomplete="name" placeholder="Jane Doe"></label>
       <label>Email<input id="e" type="email" required autocomplete="email" placeholder="jane@company.com"></label>
-      <label>I&rsquo;m interested in<select id="int"><option>ASIX Residential</option><option>ASIX Enterprise</option><option>Managed services</option><option>Not sure yet</option></select></label>
+      <label>Company (optional)<input id="co" autocomplete="organization"></label>
+      <label>Role (optional)<input id="ro" autocomplete="organization-title"></label>
+      <label>I&rsquo;m interested in<select id="int"><option>ASIX Residential</option><option>ASIX Enterprise</option><option>Managed services</option><option>Become a partner</option><option>Not sure yet</option></select></label>
       <label>Message<textarea placeholder="Tell us about your endpoints, cloud accounts, or goals..."></textarea></label>
       <label>Quick check: <span id="chq">what is 3 + 4?</span><input id="chk" inputmode="numeric" autocomplete="off" required placeholder="Answer"></label>
       <input type="text" id="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+      <label class="chk"><input type="checkbox" id="mk"><span>Email me Cydira product news and offers. I can unsubscribe at any time.</span></label>
+      <p>We use these details to answer your request. See our <a href="#privacy">privacy notice</a>.</p>
       <button class="btn" type="submit">Request demo</button>
     </form>
     <div id="ok" role="status"></div>
   </div></section>
 </div>
+<div class="view" id="v-privacy"><section class="s"><div class="wrap"><h1>Privacy notice</h1><h3>What we collect</h3><p>The details you enter in our contact form or email to us. If you accept analytics, Google Analytics also collects pages viewed, clicks, referring site, campaign tags, device type and approximate location, using cookies.</p><h3>Why</h3><p>To answer your request, to understand and improve the website, to measure our advertising and, only if you tick the box, to send you product news.</p><h3>Who processes it</h3><p>FormSubmit delivers form messages to our email. Google provides analytics. These providers may process data outside your province or Canada.</p><h3>How long we keep it</h3><p>As long as needed to respond and follow up, after which we delete it unless the law requires us to keep it.</p><h3>Your choices</h3><p>You can refuse analytics, change your choice with &ldquo;Cookie settings&rdquo; in the footer, unsubscribe from emails, or ask to see, correct or delete your information.</p><h3>Contact</h3><p>Privacy Officer, Cydira: <a href="mailto:sales@cydira.com?subject=Privacy%20request">sales@cydira.com</a></p></div></section></div>
+<div class="view" id="v-banking"><div class="hero"><div class="wrap"><h1>ASIX for banks and financial institutions</h1><p class="lead">Security monitoring and response that can support your work under the Bangladesh Bank Cyber Security Framework.</p></div></div><section class="s"><div class="wrap"><div style="display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))"><div class="card"><h3>Your servers, your data</h3><p>ASIX can run fully on your own servers. Ask us to scope an in-country deployment that fits your data residency requirements.</p></div><div class="card"><h3>Detect</h3><p>Behaviour and correlation rules, Sigma import and content packs raise alerts from your logs.</p></div><div class="card"><h3>Respond</h3><p>Cases with timelines, block lists and playbooks, each off until an administrator enables it.</p></div><div class="card"><h3>Govern and report</h3><p>Roles, single sign-on, MFA, audit logs, dashboards and retention set per data source.</p></div></div><p>Compliance depends on each institution&rsquo;s own controls and assessment. No single product delivers it.</p><a class="btn" href="#contact" data-int="ASIX Enterprise">Request a demo</a> <a class="btn alt" href="#contact" data-int="Become a partner">Become a partner</a></div></section></div>
+<div class="view" id="v-industries"><div class="hero"><div class="wrap"><h1>Security operations for your industry</h1><p class="lead">One platform, fitted to the risks your sector faces.</p></div></div><section class="s"><div class="wrap"><div style="display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))"><div class="card"><h3>Banking and financial services</h3><p>Audit trails and reporting for regulators: audit logs, dashboards and retention set per data source.</p><a class="btn" href="#contact" data-int="ASIX Enterprise">Request a demo</a> <a href="#banking">Learn more</a></div><div class="card"><h3>Government and public sector</h3><p>Data residency: ASIX can run fully on your own servers, with roles, single sign-on and MFA.</p><a class="btn" href="#contact" data-int="ASIX Enterprise">Request a demo</a></div><div class="card"><h3>Telecom</h3><p>Watching many sources at once: syslog, cloud APIs and webhooks parsed into a common format.</p><a class="btn" href="#contact" data-int="ASIX Enterprise">Request a demo</a></div><div class="card"><h3>Healthcare</h3><p>Protecting patient data: detect suspicious sign-ins and activity, and record who did what.</p><a class="btn" href="#contact" data-int="ASIX Enterprise">Request a demo</a></div><div class="card"><h3>Education</h3><p>Small IT teams: alerts grouped into cases, with ready-made content packs.</p><a class="btn" href="#contact" data-int="ASIX Enterprise">Request a demo</a></div><div class="card"><h3>Manufacturing and garments</h3><p>Ransomware and downtime: behaviour and correlation rules, with response playbooks you enable.</p><a class="btn" href="#contact" data-int="ASIX Enterprise">Request a demo</a></div><div class="card"><h3>Retail and e-commerce</h3><p>Account takeover: monitor sign-ins and collect logs from servers and cloud accounts.</p><a class="btn" href="#contact" data-int="ASIX Enterprise">Request a demo</a></div><div class="card"><h3>Managed service providers and partners</h3><p>Serve many customers from one platform with multi-tenant operation.</p><a class="btn" href="#contact" data-int="Become a partner">Become a partner</a></div></div></div></section><section class="s"><div class="wrap"><h2>What teams do with ASIX</h2><p>Some features below are part of ASIX Enterprise.</p><div style="display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))"><div class="card"><h3>Catch suspicious sign-ins</h3><p>Pull Entra ID and Microsoft 365 logs, and raise alerts with behaviour and correlation rules.</p></div><div class="card"><h3>Watch your endpoints</h3><p>Windows and Linux agents report alerts with MITRE ATT&amp;CK details, vulnerabilities and file integrity.</p></div><div class="card"><h3>Spot silent log sources</h3><p>The XDR view shows when a source goes quiet, drops or spikes.</p></div><div class="card"><h3>Block known threats</h3><p>Match new events against threat indicators and keep block lists your firewall can poll.</p></div><div class="card"><h3>Prepare for audits</h3><p>Audit logs, reports, retention per data source and read-only configuration checks. Not a certification.</p></div><div class="card"><h3>Ask in plain words</h3><p>ASIX AI searches your logs and documents using a model you run or host. It takes no action.</p></div></div></div></section><section class="s"><div class="wrap"><h2>Common questions</h2><h3>Can it run on our own servers?</h3><p>Yes. ASIX can run fully on your own servers.</p><h3>Do you charge for data volume?</h3><p>No. Enterprise is priced per endpoint. See <a href="#pricing">pricing</a>.</p><h3>Will automation act without approval?</h3><p>Automated actions are off until an administrator enables them, and every run is audited.</p><h3>Is there a free trial?</h3><p>Yes, a 30-day free trial of either edition.</p><a class="btn" href="#contact">Request a demo</a></div></section></div>
 </main>
 
 <footer><div class="wrap">
@@ -814,13 +827,18 @@ footer { background: var(--bg2); padding: 64px 0 32px; position: relative; z-ind
       <p style="font-family:'JetBrains Mono',monospace;font-size:13px">asix.cydira.com</p></div>
     <div><h4>Platform</h4><a href="#platform">ASIX Platform</a><a href="#residential">Residential</a><a href="#enterprise">Enterprise</a><a href="#pricing">Pricing</a></div>
     <div><h4>Capabilities</h4><a href="#platform">Log search</a><a href="#platform">Detections</a><a href="#platform">Threat intelligence</a><a href="#enterprise">XDR &amp; SOAR</a></div>
-    <div><h4>Company</h4><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+    <div><h4>Company</h4><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a><a href="https://docs.cydira.com/">Docs</a><a href="#industries">Industries</a><a href="#privacy">Privacy</a><a href="#" id="cs">Cookie settings</a></div>
   </div>
   <div class="copy"><span>&copy; 2026 Cydira. All rights reserved.</span><span style="font-family:'JetBrains Mono',monospace">Asynchronous Security at Scale.</span></div>
 </div></footer>
 
+<div id="cb" class="card" role="dialog" aria-label="Cookie choice" hidden>
+  <p>May we use Google Analytics cookies to measure visits and advertising? <a href="#privacy">Privacy notice</a></p>
+  <button class="btn" id="cy">Accept</button><button class="btn" id="cn">Decline</button>
+</div>
+
 <script>
-var V=["home","platform","residential","enterprise","services","pricing","about","contact"];
+var V=["home","platform","residential","enterprise","services","pricing","about","contact","privacy","banking","industries"];
 function $(i){return document.getElementById(i)}
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
 function cards(id,a){$(id).innerHTML=a.map(function(x){return '<div class="card"><h3>'+esc(x[0])+'</h3><p>'+esc(x[1])+'</p></div>'}).join("")}
@@ -901,6 +919,36 @@ function go(){
 window.addEventListener("hashchange",go);
 go();
 
+
+/* Analytics: loads only after the visitor accepts */
+var GA_ID="G-0F5CHSSCDR", gaOn=false;
+function gtag(){dataLayer.push(arguments);}
+function track(n,p){if(gaOn)gtag("event",n,p||{});}
+function pageView(){track("page_view",{page_location:location.href,page_title:location.hash.slice(1)||"home"});}
+function startGA(){
+  window["ga-disable-"+GA_ID]=false;
+  if(gaOn||GA_ID.indexOf("XXXX")>-1)return;
+  window.dataLayer=window.dataLayer||[];gaOn=true;
+  gtag("js",new Date());gtag("config",GA_ID,{send_page_view:false});
+  var t=document.createElement("script");t.async=true;t.src="https://www.googletagmanager.com/gtag/js?id="+GA_ID;
+  document.head.appendChild(t);pageView();
+}
+function getC(){try{return localStorage.getItem("consent")}catch(e){return null}}
+function setC(v){try{localStorage.setItem("consent",v)}catch(e){}$("cb").hidden=true;}
+$("cy").onclick=function(){setC("yes");startGA();};
+$("cn").onclick=function(){setC("no");gaOn=false;window["ga-disable-"+GA_ID]=true;
+  document.cookie.split(";").forEach(function(c){var n=c.split("=")[0].trim();if(n.indexOf("_ga")===0){
+    ["",";domain=."+location.hostname.split(".").slice(-2).join(".")].forEach(function(d){document.cookie=n+"=;max-age=0;path=/"+d;});}});};
+$("cs").onclick=function(e){e.preventDefault();$("cb").hidden=false;};
+if(getC()==="yes")startGA();else if(!getC())$("cb").hidden=false;
+window.addEventListener("hashchange",pageView);
+document.addEventListener("click",function(e){
+  var d=e.target.closest("a[data-int]");
+  if(d)$("int").value=d.dataset.int;
+  var a=e.target.closest('a[href^="mailto:"],a[href="#contact"]');
+  if(a)track("cta_click",{link_text:a.textContent.trim(),page:location.hash.slice(1)||"home"});
+});
+
 var chA=0,chT=Date.now();
 function newCheck(){var x=2+Math.floor(Math.random()*8),y=2+Math.floor(Math.random()*8);chA=x+y;$("chq").textContent="what is "+x+" + "+y+"?";$("chk").value="";chT=Date.now();}
 newCheck();
@@ -913,11 +961,14 @@ $("f").onsubmit=function(ev){
   var data={
     name:$("n").value, email:$("e").value, interest:$("int").value,
     message:form.querySelector("textarea").value,
+    company:$("co").value, role:$("ro").value,
+    marketing_consent:$("mk").checked?"YES ("+new Date().toISOString()+")":"no",
+    campaign:location.search.slice(1)||"none",
     _subject:"Demo request - "+$("int").value,
     _replyto:$("e").value, _template:"table", _captcha:"false", _honey:""
   };
   function fallback(){
-    var body="Name: "+data.name+"\nEmail: "+data.email+"\nInterested in: "+data.interest+"\n\nMessage:\n"+data.message;
+    var body="Name: "+data.name+"\nEmail: "+data.email+"\nCompany: "+data.company+"\nRole: "+data.role+"\nMarketing emails: "+data.marketing_consent+"\nInterested in: "+data.interest+"\n\nMessage:\n"+data.message;
     ok.textContent="We couldn\u2019t send that automatically \u2014 your email app should open with the request addressed to sales@cydira.com. Just press Send.";
     window.location.href="mailto:sales@cydira.com?subject="+encodeURIComponent(data._subject)+"&body="+encodeURIComponent(body);
   }
@@ -929,6 +980,7 @@ $("f").onsubmit=function(ev){
   }).then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});})
   .then(function(res){
     if(res.ok && String(res.j.success)==="true"){
+      track("generate_lead",{interest:data.interest});
       ok.textContent="Thanks, "+data.name+" \u2014 your request was sent to our sales team. We\u2019ll reach out to "+data.email+" shortly.";
       form.reset();newCheck();
     } else { fallback(); }
